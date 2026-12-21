@@ -3,15 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Uniom Labs</title>
-<meta name="description" content="Uniom Labs construye agentes de IA, automatizaciones y software a medida para empresas.">
-<meta property="og:title" content="Uniom Labs">
-<meta property="og:url" content="https://uniomlabs.com/">
-<meta property="og:image" content="https://uniomlabs.com/video/portada.jpg">
+<title>Uniom Labs | Render 3D, ciberseguridad y automatización</title>
+<meta name="description" content="Uniom Labs crea renders 3D de edificios, protege empresas con ciberseguridad y desarrolla SaaS y automatizaciones con inteligencia artificial.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
 <link rel="canonical" href="https://uniomlabs.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Uniom Labs">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Uniom Labs | Render 3D, ciberseguridad y automatización">
+<meta property="og:description" content="Uniom Labs crea renders 3D de edificios, protege empresas con ciberseguridad y desarrolla SaaS y automatizaciones con inteligencia artificial.">
+<meta property="og:url" content="https://uniomlabs.com/">
+<meta property="og:image" content="https://uniomlabs.com/img/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Uniom Labs: renderización 3D, ciberseguridad, SaaS y automatizaciones">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#050506">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="fuentes/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fuentes/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/video/portada.jpg" as="image" fetchpriority="high">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://uniomlabs.com/#organizacion","name":"Uniom Labs","alternateName":"Uniom","url":"https://uniomlabs.com/","logo":{"@type":"ImageObject","url":"https://uniomlabs.com/img/logo-512.png","width":512,"height":512},"image":"https://uniomlabs.com/img/compartir.jpg","description":"Estudio de renderización 3D, ciberseguridad, desarrollo SaaS y automatización con inteligencia artificial.","email":"ok2iatool@gmail.com","founder":{"@id":"https://sobremi.uniomlabs.com/#persona"},"knowsAbout":["Renderización 3D de arquitectura","Ciberseguridad para empresas","Desarrollo de SaaS y automatización con inteligencia artificial"],"contactPoint":{"@type":"ContactPoint","contactType":"sales","email":"ok2iatool@gmail.com","availableLanguage":"es"}},{"@type":"Person","@id":"https://sobremi.uniomlabs.com/#persona","name":"Matteo Russo Domingo","url":"https://sobremi.uniomlabs.com/","worksFor":{"@id":"https://uniomlabs.com/#organizacion"}},{"@type":"WebSite","@id":"https://uniomlabs.com/#web","url":"https://uniomlabs.com/","name":"Uniom Labs","inLanguage":"es","publisher":{"@id":"https://uniomlabs.com/#organizacion"}},{"@type":"WebPage","@id":"https://uniomlabs.com/#pagina","url":"https://uniomlabs.com/","name":"Uniom Labs | Render 3D, ciberseguridad y automatización","description":"Uniom Labs crea renders 3D de edificios, protege empresas con ciberseguridad y desarrolla SaaS y automatizaciones con inteligencia artificial.","inLanguage":"es","isPartOf":{"@id":"https://uniomlabs.com/#web"},"about":{"@id":"https://uniomlabs.com/#organizacion"},"primaryImageOfPage":"https://uniomlabs.com/img/compartir.jpg"},{"@type":"ItemList","name":"Servicios","itemListElement":[{"@type":"ListItem","position":1,"name":"Renderización 3D","url":"https://uniomlabs.com/renderizacion-3d/"},{"@type":"ListItem","position":2,"name":"Ciberseguridad","url":"https://uniomlabs.com/ciberseguridad/"},{"@type":"ListItem","position":3,"name":"SaaS y automatizaciones","url":"https://uniomlabs.com/saas-y-automatizaciones/"}]}]}</script>
 <style>
 @font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(fuentes/Inter-latin.woff2) format('woff2')}
 @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:100 800;font-display:swap;src:url(fuentes/JetBrainsMono-latin.woff2) format('woff2')}
@@ -63,6 +76,9 @@ h2{font-size:clamp(40px,6vw,92px)}
 #saas img{object-position:50% 50%}
 .serv::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,5,6,.94),rgba(5,5,6,.6) 22%,transparent 48%);pointer-events:none}
 .serv-t{position:relative;z-index:2;padding:0 32px 48px}
+.serv-a{position:absolute;inset:0;z-index:3}
+.serv-a:focus-visible{outline-offset:-6px}
+.serv:hover h2{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.14em}
 .serv .mono{color:rgba(255,255,255,.75)}
 .serv h2{margin:14px 0 0;font-size:clamp(26px,2.9vw,60px);line-height:1.02;min-height:2.04em}
 .js .serv img{opacity:0;transform:scale(1.08);transition:opacity .8s ease,transform 1.4s cubic-bezier(.2,.7,.2,1)}
@@ -70,12 +86,6 @@ h2{font-size:clamp(40px,6vw,92px)}
 .js .serv.in img,.js .serv.in .serv-t{opacity:1;transform:none}
 .js .serv:nth-child(2) img,.js .serv:nth-child(2) .serv-t{transition-delay:.15s}
 .js .serv:nth-child(3) img,.js .serv:nth-child(3) .serv-t{transition-delay:.3s}
-
-/* sobre mi */
-.sobre{min-height:100svh;display:grid;align-items:center;padding:140px 0}
-.sobre .wrap{width:100%}
-.sobre h2{margin:32px 0 36px -.06em;max-width:9ch;font-size:clamp(52px,10vw,168px);line-height:.94}
-.sobre p{color:var(--fg-2);font-size:clamp(18px,1.6vw,24px);letter-spacing:-.01em}
 
 @media (max-width:960px){
   .wrap{padding:0 20px}
@@ -107,7 +117,7 @@ h2{font-size:clamp(40px,6vw,92px)}
     <nav class="nav-links" aria-label="Principal">
       <a href="#capacidades">Capacidades</a>
       <a href="#saas">Sistema</a>
-      <a href="#sobre-mi">Sobre mí</a>
+      <a href="http://sobremi.uniomlabs.com/">Sobre mí</a>
       <a href="mailto:ok2iatool@gmail.com">Contacto</a>
     </nav>
     <a class="btn" href="mailto:ok2iatool@gmail.com">Hablemos <span class="arr">→</span></a>
@@ -116,32 +126,27 @@ h2{font-size:clamp(40px,6vw,92px)}
 
 <main>
 <section class="hero">
-  <h1 class="sr">Uniom Labs</h1>
+  <h1 class="sr">Uniom Labs: renderización 3D, ciberseguridad, SaaS y automatizaciones con IA</h1>
   <video class="hero-video" poster="video/portada.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"><source src="video/portada-movil.mp4" media="(max-width:600px) and (orientation:portrait)" type="video/mp4"><source src="video/portada.mp4" type="video/mp4"></video>
 </section>
 
 <div class="servs" id="capacidades">
   <section class="serv" id="render-3d">
-    <img src="img/servicios/render-3d.webp" width="2560" height="1440" loading="lazy" alt="Edificio residencial renderizado en 3D al atardecer">
+    <img src="img/servicios/render-3d.webp" width="2560" height="1440" loading="lazy" alt="Render 3D de un edificio residencial al atardecer, visto desde la calle">
     <div class="serv-t"><span class="mono">01</span><h2>Renderización 3D</h2></div>
+    <a class="serv-a" href="/renderizacion-3d/" aria-label="Renderización 3D"></a>
   </section>
   <section class="serv" id="ciberseguridad">
-    <img src="img/servicios/ciberseguridad.webp" width="1920" height="1080" loading="lazy" alt="Candado de metal sobre un campo de bloques con luces">
+    <img src="img/servicios/ciberseguridad.webp" width="1920" height="1080" loading="lazy" alt="Candado de metal sobre un campo de bloques oscuros con luces">
     <div class="serv-t"><span class="mono">02</span><h2>Ciberseguridad</h2></div>
+    <a class="serv-a" href="/ciberseguridad/" aria-label="Ciberseguridad"></a>
   </section>
   <section class="serv" id="saas">
-    <picture><source media="(min-width:761px)" srcset="img/servicios/saas-vertical.webp"><img src="img/servicios/saas.webp" width="2560" height="1440" loading="lazy" alt="Pantalla del Uniom Marketing System"></picture>
+    <picture><source media="(min-width:761px)" srcset="img/servicios/saas-vertical.webp"><img src="img/servicios/saas.webp" width="2560" height="1440" loading="lazy" alt="Pantalla del Uniom Marketing System con publicaciones programadas y clientes potenciales"></picture>
     <div class="serv-t"><span class="mono">03</span><h2>SaaS y automatizaciones</h2></div>
+    <a class="serv-a" href="/saas-y-automatizaciones/" aria-label="SaaS y automatizaciones"></a>
   </section>
 </div>
-
-<section class="sobre" id="sobre-mi">
-  <div class="wrap">
-    <span class="mono">Sobre mí</span>
-    <h2>Matteo Russo Domingo</h2>
-    <p>La persona detrás de Uniom Labs.</p>
-  </div>
-</section>
 
 </main>
 
