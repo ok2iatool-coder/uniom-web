@@ -64,11 +64,13 @@ h2{font-size:clamp(40px,6vw,92px)}
 /* hero */
 .hero{height:100vh;height:100svh;min-height:620px;position:relative;overflow:hidden}
 .hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;pointer-events:none;filter:brightness(.82)}
-.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 80% 70% at 50% 45%,transparent 40%,rgba(5,5,6,.75));pointer-events:none}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--bg) 0,rgba(5,5,6,.86) 9%,rgba(5,5,6,.5) 20%,rgba(5,5,6,.16) 32%,transparent 42%),radial-gradient(ellipse 80% 70% at 50% 45%,transparent 40%,rgba(5,5,6,.75));pointer-events:none}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 /* servicios */
 .servs{height:100vh;height:100svh;min-height:620px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line-2)}
+.servs{position:relative}
+.servs::before{content:"";position:absolute;inset:0 0 auto;height:clamp(150px,30vh,320px);z-index:2;pointer-events:none;background:linear-gradient(180deg,var(--bg) 0,rgba(5,5,6,.86) 20%,rgba(5,5,6,.5) 48%,rgba(5,5,6,.16) 76%,transparent)}
 .serv{position:relative;overflow:hidden;display:flex;align-items:flex-end;background:var(--bg)}
 .serv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 #render-3d img{object-position:30% 50%}
@@ -106,6 +108,7 @@ h2{font-size:clamp(40px,6vw,92px)}
 }
 @media (max-width:760px){
   .servs{grid-template-columns:none;grid-template-rows:repeat(3,minmax(0,1fr))}
+  .servs::before{height:96px}
   #render-3d img{object-position:50% 45%}
   #ciberseguridad img{object-position:50% 38%}
   #saas img{object-position:50% 30%}
