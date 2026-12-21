@@ -41,114 +41,49 @@ h2{font-size:clamp(40px,6vw,92px)}
 .logo-w small{font-size:8px;letter-spacing:.44em;font-weight:600;margin-top:3px;padding-left:1px}
 
 /* nav */
-.nav{position:fixed;inset:0 0 auto;z-index:50;background:rgba(120,120,128,.14);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);border-bottom:1px solid rgba(255,255,255,.08);transition:background .3s}
-.nav.scrolled{background:rgba(120,120,128,.2)}
+.nav{position:fixed;inset:0 0 auto;z-index:50;background:rgba(5,5,6,.12);border-bottom:1px solid rgba(255,255,255,.1);transition:background .3s}
+.nav.scrolled{background:rgba(5,5,6,.3)}
 .nav-in{display:flex;align-items:center;gap:36px;height:76px}
 .nav-links{display:flex;gap:32px;margin-left:auto;font-size:14px;color:var(--fg-2)}
 .nav-links a:hover{color:var(--fg)}
 .nav .btn{padding:10px 16px;font-size:13.5px;gap:16px}
 
 /* hero */
-.hero{height:100vh;height:100svh;min-height:620px;position:relative;overflow:hidden;display:flex;align-items:flex-end}
-.hero-video{position:absolute;top:0;right:0;width:100%;height:100%;object-fit:cover;object-position:center;pointer-events:none;filter:brightness(.82)}
-.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 80% 70% at 50% 45%,transparent 40%,rgba(5,5,6,.75)),linear-gradient(0deg,var(--bg),transparent 32%);pointer-events:none}
-.hero-in{position:relative;z-index:2;width:100%;padding-bottom:72px;display:grid;gap:36px}
+.hero{height:100vh;height:100svh;min-height:620px;position:relative;overflow:hidden}
+.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;pointer-events:none;filter:brightness(.82)}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 80% 70% at 50% 45%,transparent 40%,rgba(5,5,6,.75));pointer-events:none}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.hero-row{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
-.scroll{display:flex;align-items:center;gap:12px}
-.scroll i{width:1px;height:36px;background:linear-gradient(var(--fg),transparent);animation:drop 2s ease-in-out infinite}
-@keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 
-/* destacados (slider) */
-.feat{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden}
-.feat-track{display:flex;width:max-content;animation:slide 50s linear infinite}
-.feat:hover .feat-track{animation-play-state:paused}
-.feat a{width:420px;padding:28px 32px 32px;border-right:1px solid var(--line);display:grid;gap:12px;transition:background .25s}
-.feat a:hover{background:var(--bg-2)}
-.feat b{font-weight:500;font-size:20px;letter-spacing:-.02em;line-height:1.2}
-@keyframes slide{to{transform:translateX(-50%)}}
+/* servicios */
+.serv{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden;display:flex;align-items:flex-end;border-top:1px solid var(--line)}
+.serv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.serv::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,5,6,.92),rgba(5,5,6,.5) 24%,transparent 52%);pointer-events:none}
+#saas::after{background:linear-gradient(0deg,var(--bg) 14%,rgba(5,5,6,.86) 34%,transparent 62%)}
+.serv .wrap{position:relative;z-index:2;width:100%;padding-bottom:72px}
+.serv .mono{color:rgba(255,255,255,.75)}
+.serv h2{margin:18px 0 0 -.04em;font-size:clamp(40px,7vw,120px)}
+.js .serv img{opacity:0;transform:scale(1.08);transition:opacity .8s ease,transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.js .serv .wrap{opacity:0;transform:translateY(32px);transition:opacity .7s ease .15s,transform .7s cubic-bezier(.2,.7,.2,1) .15s}
+.js .serv.in img,.js .serv.in .wrap{opacity:1;transform:none}
 
-.sec{padding:160px 0;position:relative}
-.sec+.sec{border-top:1px solid var(--line)}
-
-/* frase */
-.mission{font-size:clamp(28px,3.4vw,52px);letter-spacing:-.035em;line-height:1.12;max-width:24ch;font-weight:500}
-.mission span{color:var(--muted)}
-
-/* capacidades */
-.caps{margin-top:96px;border-top:1px solid var(--line-2)}
-.cap{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;padding:34px 0;border-bottom:1px solid var(--line-2);transition:padding .3s}
-.cap:hover{padding-left:16px}
-.cap h3{font-size:clamp(30px,4vw,60px);letter-spacing:-.045em}
-.cap p{color:var(--fg-2);font-size:17px}
-
-/* sistema */
-.sys-head{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap;margin-bottom:56px}
-.tabs{display:flex;gap:6px;flex-wrap:wrap}
-.tab{all:unset;cursor:pointer;font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:10px 14px;border:1px solid var(--line-2);transition:color .2s,border-color .2s,background .2s}
-.tab:hover{color:var(--fg)}
-.tab[aria-selected=true]{color:var(--fg);background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.4)}
-.tab:focus-visible{outline:1px solid var(--fg);outline-offset:2px}
-.screen{border:1px solid var(--line-2);position:relative;background:#000}
-.screen .crop{overflow:hidden;aspect-ratio:1188/700}
-.screen img{width:121.3%;max-width:none;margin-left:-20.25%;transition:opacity .3s}
-.corner{position:absolute;width:14px;height:14px;border:0 solid var(--fg)}
-.c1{top:-7px;left:-7px;border-width:1px 0 0 1px}.c2{top:-7px;right:-7px;border-width:1px 1px 0 0}
-.c3{bottom:-7px;left:-7px;border-width:0 0 1px 1px}.c4{bottom:-7px;right:-7px;border-width:0 1px 1px 0}
-
-/* cifras */
-.nums{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line-2)}
-.num{padding:40px 24px 0 0;display:grid;gap:14px}
-.num+.num{padding-left:24px;border-left:1px solid var(--line-2)}
-.num b{font-size:clamp(56px,6.6vw,108px);font-weight:500;letter-spacing:-.06em;line-height:.9}
-.num b small{font-size:.36em;color:var(--muted);letter-spacing:-.02em;margin-left:4px}
-
-/* contacto */
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:end}
-.contact h2{font-size:clamp(64px,10vw,168px)}
-form{border:1px solid var(--line-2);display:grid}
-.f{display:grid;gap:6px;padding:18px 22px;border-bottom:1px solid var(--line-2)}
-.f label{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.f input,.f textarea{all:unset;font:inherit;color:var(--fg);width:100%}
-.f textarea{min-height:90px;display:block;white-space:pre-wrap}
-.f:focus-within{background:var(--bg-2)}
-form .btn{border:0;justify-content:space-between;padding:20px 22px;background:rgba(255,255,255,.04)}
-form .btn:hover{background:rgba(255,255,255,.1)}
-.sent{display:none;padding:14px 22px;font-size:14px;color:#9FE2BF;border-top:1px solid var(--line-2)}
-
-footer{border-top:1px solid var(--line);padding:40px 0}
-.foot{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
-.foot nav{display:flex;gap:24px;font-size:14px;color:var(--fg-2)}
-.foot nav a:hover{color:var(--fg)}
-
-.rv{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
-.rv.in{opacity:1;transform:none}
+/* sobre mi */
+.sobre{min-height:100svh;display:grid;align-items:center;padding:140px 0}
+.sobre .wrap{width:100%}
+.sobre h2{margin:32px 0 36px -.06em;max-width:9ch;font-size:clamp(52px,10vw,168px);line-height:.94}
+.sobre p{color:var(--fg-2);font-size:clamp(18px,1.6vw,24px);letter-spacing:-.01em}
 
 @media (max-width:960px){
   .wrap{padding:0 20px}
   .nav-links{display:none}
   .nav .btn{margin-left:auto}
-  .hero-video{height:100%}
-  .hero::after{background:linear-gradient(0deg,var(--bg),rgba(5,5,6,.55) 22%,transparent 48%)}
-  .hero-in{padding-bottom:48px}
-  .feat a{width:300px;padding:22px 20px 26px}
-  .sec{padding:110px 0}
-  .caps{margin-top:64px}
-  .cap{grid-template-columns:1fr;gap:10px;padding:28px 0}
-  .cap .mono{text-align:left}
-  .cap:hover{padding-left:0}
-  .nums{grid-template-columns:1fr 1fr}
-  .num:nth-child(3){padding-left:0;border-left:0}
-  .num{padding-bottom:36px}
-  .num:nth-child(n+3){border-top:1px solid var(--line-2)}
-  .contact{grid-template-columns:1fr;gap:48px}
+  .serv .wrap{padding-bottom:48px}
+  #ciberseguridad img{object-position:63% 50%}
+  #saas img{object-position:22% 50%}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-  .rv{opacity:1;transform:none}
 }
 .nav nav a{color:rgba(255,255,255,.86)}
-.hero-row .mono{color:rgba(255,255,255,.8)}
 </style>
 </head>
 <body>
@@ -161,107 +96,44 @@ footer{border-top:1px solid var(--line);padding:40px 0}
     </a>
     <nav class="nav-links" aria-label="Principal">
       <a href="#capacidades">Capacidades</a>
-      <a href="#sistema">Sistema</a>
-      <a href="#contacto">Contacto</a>
+      <a href="#saas">Sistema</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="mailto:ok2iatool@gmail.com">Contacto</a>
     </nav>
-    <a class="btn" href="#contacto">Hablemos <span class="arr">→</span></a>
+    <a class="btn" href="mailto:ok2iatool@gmail.com">Hablemos <span class="arr">→</span></a>
   </div>
 </header>
 
 <main>
 <section class="hero">
+  <h1 class="sr">Uniom Labs</h1>
   <video class="hero-video" poster="video/portada.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"><source src="video/portada-movil.mp4" media="(max-width:600px) and (orientation:portrait)" type="video/mp4"><source src="video/portada.mp4" type="video/mp4"></video>
-  <div class="wrap hero-in">
-    <h1 class="sr">Uniom Labs</h1>
-    <div class="hero-row rv">
-      <a class="btn" href="#contacto">Hablemos <span class="arr">→</span></a>
-      <span class="scroll mono"><i></i>Agentes de IA · Automatización · Software</span>
-    </div>
-  </div>
 </section>
 
-<div class="feat" aria-label="Destacados">
-  <div class="feat-track">
-    <a href="https://beagentry.com/la-app/"><span class="mono">Marketing System</span><b>Un equipo de agentes de IA que lleva tu marketing</b></a>
-    <a href="https://beagentry.com/torre-aurora/"><span class="mono">Torre Aurora</span><b>Un edificio que no existe. Recórrelo por dentro</b></a>
-    <a href="#capacidades"><span class="mono">Agentes</span><b>Atención 24/7 en WhatsApp, web y email</b></a>
-    <a href="#capacidades"><span class="mono">Automatización</span><b>Del email a tu gestión, sin tocar nada</b></a>
-    <a href="#capacidades"><span class="mono">Software</span><b>Apps de escritorio, paneles y SaaS</b></a>
-    <a href="https://beagentry.com/la-app/" aria-hidden="true" tabindex="-1"><span class="mono">Marketing System</span><b>Un equipo de agentes de IA que lleva tu marketing</b></a>
-    <a href="https://beagentry.com/torre-aurora/" aria-hidden="true" tabindex="-1"><span class="mono">Torre Aurora</span><b>Un edificio que no existe. Recórrelo por dentro</b></a>
-    <a href="#capacidades" aria-hidden="true" tabindex="-1"><span class="mono">Agentes</span><b>Atención 24/7 en WhatsApp, web y email</b></a>
-    <a href="#capacidades" aria-hidden="true" tabindex="-1"><span class="mono">Automatización</span><b>Del email a tu gestión, sin tocar nada</b></a>
-    <a href="#capacidades" aria-hidden="true" tabindex="-1"><span class="mono">Software</span><b>Apps de escritorio, paneles y SaaS</b></a>
-  </div>
+<div class="servs" id="capacidades">
+  <section class="serv" id="render-3d">
+    <img src="img/servicios/render-3d.webp" width="2560" height="1440" loading="lazy" alt="Edificio residencial renderizado en 3D al atardecer">
+    <div class="wrap"><span class="mono">01</span><h2>Renderización 3D</h2></div>
+  </section>
+  <section class="serv" id="ciberseguridad">
+    <img src="img/servicios/ciberseguridad.webp" width="1920" height="1080" loading="lazy" alt="Candado de metal sobre un campo de bloques con luces">
+    <div class="wrap"><span class="mono">02</span><h2>Ciberseguridad</h2></div>
+  </section>
+  <section class="serv" id="saas">
+    <img src="img/servicios/saas.webp" width="2560" height="1440" loading="lazy" alt="Pantalla del Uniom Marketing System">
+    <div class="wrap"><span class="mono">03</span><h2>SaaS y automatizaciones</h2></div>
+  </section>
 </div>
 
-<section class="sec" id="capacidades">
+<section class="sobre" id="sobre-mi">
   <div class="wrap">
-    <p class="mission rv">Construimos la máquina que hace el trabajo repetitivo. <span>Y te la entregamos.</span></p>
-    <div class="caps">
-      <div class="cap rv"><h3>Agentes de IA</h3><p>Atienden, cualifican y agendan. 24/7.</p></div>
-      <div class="cap rv"><h3>Automatización</h3><p>Tus herramientas, conectadas. Sin copiar y pegar.</p></div>
-      <div class="cap rv"><h3>Webs</h3><p>Rápidas, a medida, hechas para vender.</p></div>
-      <div class="cap rv"><h3>Software</h3><p>Lo que necesitas y no existe.</p></div>
-    </div>
+    <span class="mono">Sobre mí</span>
+    <h2>Matteo Russo Domingo</h2>
+    <p>La persona detrás de Uniom Labs.</p>
   </div>
 </section>
 
-<section class="sec" id="sistema">
-  <div class="wrap">
-    <div class="sys-head rv">
-      <div><span class="mono">Sistema propio</span><h2 style="margin-top:20px">Marketing System</h2></div>
-      <div class="tabs" role="tablist" aria-label="Módulos">
-        <button class="tab" role="tab" aria-selected="true" data-img="marca-oscuro-1440.webp">Marca</button>
-        <button class="tab" role="tab" aria-selected="false" data-img="competencia-oscuro-1440.webp">Competencia</button>
-        <button class="tab" role="tab" aria-selected="false" data-img="piloto-claro-1440.webp">Piloto</button>
-        <button class="tab" role="tab" aria-selected="false" data-img="publicacion-claro-1440.webp">Publicación</button>
-        <button class="tab" role="tab" aria-selected="false" data-img="videos-claro-1440.webp">Vídeos</button>
-      </div>
-    </div>
-    <div class="screen rv" role="tabpanel">
-      <span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
-      <div class="crop"><img id="sys-img" src="img/marketing-system/marca-oscuro-1440.webp" width="1440" height="912" loading="lazy" alt="Pantalla del Marketing System"></div>
-    </div>
-  </div>
-</section>
-
-<!-- COMPROMISOS: CONFIRMAR -->
-<section class="sec" style="padding-top:0;border-top:0">
-  <div class="wrap">
-    <div class="nums">
-      <div class="num rv"><b>48<small>h</small></b><span class="mono">Propuesta cerrada</span></div>
-      <div class="num rv"><b>100<small>%</small></b><span class="mono">El código es tuyo</span></div>
-      <div class="num rv"><b>0</b><span class="mono">Permanencia</span></div>
-      <div class="num rv"><b>30<small>días</small></b><span class="mono">Ajustes incluidos</span></div>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="contacto">
-  <div class="wrap contact">
-    <h2 class="rv">Hablemos.</h2>
-    <form id="form" class="rv" novalidate>
-      <div class="f"><label for="f-n">Nombre</label><input id="f-n" name="nombre" autocomplete="name" required></div>
-      <div class="f"><label for="f-e">Email</label><input id="f-e" type="email" name="email" autocomplete="email" required></div>
-      <div class="f"><label for="f-m">Qué quieres automatizar</label><textarea id="f-m" name="mensaje" required></textarea></div>
-      <button class="btn" type="submit">Enviar <span class="arr">→</span></button>
-      <p class="sent" id="sent">Tu correo se ha abierto con el mensaje listo.</p>
-    </form>
-  </div>
-</section>
 </main>
-
-<footer>
-  <div class="wrap foot">
-    <span class="mono">© 2026 Uniom Labs</span>
-    <nav aria-label="Pie">
-      <a href="mailto:ok2iatool@gmail.com" id="mail-link">Email</a>
-      <a href="https://www.instagram.com/beagentry0/" rel="noopener">Instagram</a>
-      <a href="https://discord.gg/UtnUYCBJ9S" rel="noopener">Discord</a>
-    </nav>
-  </div>
-</footer>
 
 <script>
 (function(){
@@ -270,19 +142,9 @@ footer{border-top:1px solid var(--line);padding:40px 0}
   if(reduce&&hv){hv.removeAttribute('autoplay');hv.pause()}
   function sc(){nav.classList.toggle('scrolled',scrollY>10)}addEventListener('scroll',sc,{passive:true});sc();
 
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
-  document.querySelectorAll('.rv').forEach(function(x){io.observe(x)});
-
-  var tabs=[].slice.call(document.querySelectorAll('.tab')),img=document.getElementById('sys-img');
-  tabs.forEach(function(t){t.addEventListener('click',function(){
-    tabs.forEach(function(x){x.setAttribute('aria-selected',x===t)});
-    img.style.opacity=0;setTimeout(function(){img.src='img/marketing-system/'+t.dataset.img;img.alt='Marketing System: '+t.textContent;img.style.opacity=1},180)})});
-
-  var f=document.getElementById('form'),to=document.getElementById('mail-link').getAttribute('href').replace('mailto:','');
-  f.addEventListener('submit',function(e){e.preventDefault();if(!f.checkValidity()){f.reportValidity();return}
-    var d=new FormData(f);
-    location.href='mailto:'+to+'?subject='+encodeURIComponent('Proyecto · '+d.get('nombre'))+'&body='+encodeURIComponent('Nombre: '+d.get('nombre')+'\nEmail: '+d.get('email')+'\n\n'+d.get('mensaje'));
-    document.getElementById('sent').style.display='block'});
+  document.documentElement.classList.add('js');
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.2});
+  document.querySelectorAll('.serv').forEach(function(x){io.observe(x)});
 })();
 </script>
 </body>
