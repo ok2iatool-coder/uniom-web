@@ -26,6 +26,7 @@ h2{font-size:clamp(40px,6vw,92px)}
 .logo-w small{font-size:8px;letter-spacing:.44em;font-weight:600;margin-top:3px;padding-left:1px}
 
 /* nav */
+.nav .idioma{font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;color:rgba(255,255,255,.86);padding:12px 4px}.nav .idioma:hover{color:#fff;text-decoration:underline;text-underline-offset:.3em}
 .nav{position:fixed;inset:0 0 auto;z-index:50;background:rgba(5,5,6,.12);border-bottom:1px solid rgba(255,255,255,.1);transition:background .3s}
 .nav.scrolled{background:rgba(5,5,6,.3)}
 .nav-in{display:flex;align-items:center;gap:36px;height:76px}
@@ -61,6 +62,6 @@ h1{margin:20px 0 0 -.04em;font-size:clamp(42px,7.4vw,124px)}
 .pie .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:14px;color:var(--fg-2)}
 .pie nav{display:flex;gap:22px;flex-wrap:wrap}
 .pie a:hover{color:var(--fg)}
-@media (max-width:960px){.wrap{padding:0 20px}.nav-links{display:none}.nav .btn{margin-left:auto}.dos{grid-template-columns:1fr;gap:26px}.bloque{padding-top:80px}}
+@media (max-width:960px){.wrap{padding:0 20px}.nav-links{display:none}.nav .idioma{margin-left:auto}.nav-in{gap:16px}.dos{grid-template-columns:1fr;gap:26px}.bloque{padding-top:80px}}
 @media (max-width:600px){.lista>div{grid-template-columns:1fr;gap:8px}.otros{grid-template-columns:1fr}.pie{margin-top:80px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
