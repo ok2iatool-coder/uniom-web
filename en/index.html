@@ -80,7 +80,7 @@ h2{font-size:clamp(40px,6vw,92px)}
 .serv{position:relative;overflow:hidden;display:flex;align-items:flex-end;background:var(--bg)}
 .serv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 #render-3d img{object-position:30% 50%}
-#ciberseguridad img{object-position:67% 50%}
+#ciberseguridad img{object-position:50% 50%}
 #saas img{object-position:50% 50%}
 .serv::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,5,6,.94),rgba(5,5,6,.6) 22%,transparent 48%);pointer-events:none}
 .serv-t{position:relative;z-index:2;padding:0 32px 48px}
@@ -116,7 +116,7 @@ h2{font-size:clamp(40px,6vw,92px)}
   .servs{grid-template-columns:none;grid-template-rows:repeat(3,minmax(0,1fr))}
   .servs::before{height:96px}
   #render-3d img{object-position:50% 45%}
-  #ciberseguridad img{object-position:50% 38%}
+  #ciberseguridad img{object-position:60% 30%}
   #saas img{object-position:50% 30%}
   .serv-t{padding:0 20px 20px}
   .serv h2{margin-top:6px;min-height:0;font-size:27px}
@@ -160,7 +160,7 @@ h2{font-size:clamp(40px,6vw,92px)}
     <a class="serv-a" href="/en/3d-rendering/" aria-label="3D rendering"></a>
   </section>
   <section class="serv" id="ciberseguridad">
-    <img src="/img/servicios/ciberseguridad.webp" width="1920" height="1080" loading="lazy" alt="Metal padlock on a field of dark blocks with lights">
+    <picture><source media="(min-width:761px)" srcset="/img/servicios/candado-vertical.webp"><img src="/img/servicios/candado.webp" width="1920" height="1080" loading="lazy" alt="Brushed steel padlock with a lit keyhole on a field of dark blocks"></picture>
     <div class="serv-t"><span class="mono">02</span><h2>Cybersecurity</h2></div>
     <a class="serv-a" href="/en/cybersecurity/" aria-label="Cybersecurity"></a>
   </section>
