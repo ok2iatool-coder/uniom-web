@@ -107,6 +107,38 @@ h2{font-size:clamp(40px,6vw,92px)}
 .empresas p{margin-top:28px;max-width:44ch;font-size:clamp(18px,1.6vw,24px);line-height:1.42;color:var(--fg-2)}
 @media (max-width:760px){.empresas{padding-top:96px}.empresas p{margin-top:20px}}
 
+/* consulta */
+.consulta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 40px;margin-bottom:110px}
+.consulta[hidden],.consulta-ok[hidden],.consulta-error[hidden]{display:none}
+.consulta .todo{grid-column:1/-1}
+.consulta fieldset{border:0;margin:0;padding:0;min-width:0}
+.consulta legend,.consulta .campo>span{display:block;padding:0;margin-bottom:14px;font-size:15px;color:var(--fg-2)}
+.temas{display:flex;flex-wrap:wrap;gap:10px}
+.temas label{position:relative;cursor:pointer}
+.temas input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.temas span{display:block;padding:12px 18px;border:1px solid var(--line-2);font-size:15px;transition:background .2s,border-color .2s,color .2s}
+.temas label:hover span{border-color:#77777d}
+.temas input:checked+span{background:var(--fg);border-color:var(--fg);color:var(--bg)}
+.temas input:focus-visible+span{outline:1px solid var(--fg);outline-offset:3px}
+.campo{display:block}
+.campo input,.campo textarea{display:block;width:100%;font:inherit;font-size:18px;color:var(--fg);background:var(--bg-2);border:1px solid var(--line-2);padding:15px 16px;transition:border-color .2s;color-scheme:dark}
+.campo textarea{min-height:150px;resize:vertical}
+.campo input:hover,.campo textarea:hover{border-color:#55555b}
+.campo input:focus,.campo textarea:focus{outline:0;border-color:var(--fg)}
+.trampa{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.acepto{display:flex;gap:14px;align-items:flex-start;font-size:15px;color:var(--fg-2);max-width:64ch;cursor:pointer}
+.acepto input{flex:none;width:20px;height:20px;margin:1px 0 0;accent-color:#EDEDEA}
+.datos{margin-top:14px;font-size:14px;color:var(--fg-2);max-width:72ch}
+.datos summary{cursor:pointer;text-decoration:underline;text-underline-offset:.25em}
+.datos p{margin-top:12px}
+.enviar{font:inherit;font-size:17px;font-weight:500;padding:18px 26px;border:1px solid var(--fg);background:var(--fg);color:var(--bg);cursor:pointer;transition:background .2s}
+.enviar:hover{background:#fff}.enviar:disabled{opacity:.6;cursor:default}
+.consulta-error{margin-top:18px;font-size:16px;color:#FFB4A8}.consulta-error a{color:var(--fg);text-decoration:underline;text-underline-offset:.2em}
+.consulta-ok{margin-bottom:110px;padding:44px 0;border-top:1px solid var(--line-2);outline:0}
+.consulta-ok strong{display:block;font-weight:500;font-size:clamp(32px,4vw,64px);letter-spacing:-.04em;line-height:1.05}
+.consulta-ok p{margin-top:16px;font-size:19px;color:var(--fg-2)}.consulta-ok b{font-weight:500;color:var(--fg);overflow-wrap:anywhere}
+@media (max-width:760px){.consulta{grid-template-columns:minmax(0,1fr);gap:28px;margin-bottom:80px}.enviar{width:100%}.consulta-ok{margin-bottom:80px}}
+
 /* contacto */
 .contacto{padding:140px 0 40px}
 .contacto h2{font-size:clamp(48px,8vw,136px);margin:22px 0 64px -.05em}
@@ -154,7 +186,7 @@ h2{font-size:clamp(40px,6vw,92px)}
       <a href="#contacto">Contact</a>
     </nav>
     <a class="idioma" href="/" hreflang="es" lang="es" aria-label="Versión en español">ES</a>
-    <a class="btn" href="mailto:uniomlabs@gmail.com?subject=Enquiry&amp;body=What%20do%20you%20need%3F%0D%0A%0D%0A%0D%0AHow%20do%20you%20do%20it%20now%3F%0D%0A%0D%0A%0D%0AWhen%20do%20you%20need%20it%3F%0D%0A">Tell me <span class="arr">→</span></a>
+    <a class="btn" href="#contacto">Tell me <span class="arr">→</span></a>
   </div>
 </header>
 
@@ -204,6 +236,20 @@ h2{font-size:clamp(40px,6vw,92px)}
   <div class="wrap">
     <span class="mono">Contact</span>
     <h2>What do you need?</h2>
+    <form class="consulta" id="consulta" action="https://formsubmit.co/uniomlabs@gmail.com" method="post" data-enviando="Sending…">
+      <input type="hidden" name="_subject" value="Enquiry from uniomlabs.com"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
+      <fieldset class="todo"><legend>What would you like to talk about?</legend><div class="temas"><label><input type="radio" name="Topic" value="Custom software"><span>Custom software</span></label><label><input type="radio" name="Topic" value="Automation"><span>Automation</span></label><label><input type="radio" name="Topic" value="3D rendering"><span>3D rendering</span></label><label><input type="radio" name="Topic" value="Cybersecurity"><span>Cybersecurity</span></label><label><input type="radio" name="Topic" value="Something else"><span>Something else</span></label></div></fieldset>
+      <label class="campo todo"><span>Tell us what you need</span><textarea name="message" rows="5" maxlength="4000" required></textarea></label>
+      <label class="campo"><span>Name</span><input name="name" autocomplete="name" maxlength="120" required></label>
+      <label class="campo"><span>Company (optional)</span><input name="company" autocomplete="organization" maxlength="160"></label>
+      <label class="campo todo"><span>Email</span><input type="email" name="email" autocomplete="email" maxlength="200" required></label>
+      <div class="trampa" aria-hidden="true"><label>Leave this field empty<input name="_honey" tabindex="-1" autocomplete="off"></label></div>
+      <div class="todo"><label class="acepto"><input type="checkbox" required><span>I agree that Uniom Labs may use these details to answer my enquiry.</span></label>
+      <details class="datos"><summary>What we do with your data</summary><p>The controller is Matteo Russo Domingo (Uniom Labs). We use what you write only to answer you. Delivery is handled by FormSubmit, which keeps a copy for 30 days and emails it to us. You can ask to see, correct or delete your data by writing to uniomlabs@gmail.com, and complain to the Spanish Data Protection Agency.</p></details></div>
+      <div class="todo"><button class="enviar" type="submit">Send enquiry <span aria-hidden="true">→</span></button>
+      <p class="consulta-error" id="consulta-estado" role="alert" hidden>It could not be sent. Your text is still here: try again or <a href="mailto:uniomlabs@gmail.com">send it by email</a>.</p></div>
+    </form>
+    <div class="consulta-ok" id="consulta-ok" role="status" tabindex="-1" hidden><strong>Received.</strong><p>We will reply to <b></b>.</p></div>
     <div class="vias">
       <a href="mailto:uniomlabs@gmail.com"><span class="mono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14"/><path d="M3 6l9 7 9-7"/></svg>Email</span><b>uniomlabs@gmail.com</b><span aria-hidden="true">→</span></a>
       <a href="https://www.instagram.com/uniomlabs/" target="_blank" rel="noopener"><span class="mono"><svg class="ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg>Instagram</span><b>@uniomlabs</b><span aria-hidden="true">→</span></a>
@@ -252,5 +298,6 @@ h2{font-size:clamp(40px,6vw,92px)}
   document.querySelectorAll('.serv').forEach(function(x){io.observe(x)});
 })();
 </script>
+<script src="/js/consulta.js" defer></script>
 </body>
 </html>
