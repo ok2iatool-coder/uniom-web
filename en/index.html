@@ -101,6 +101,17 @@ h2{font-size:clamp(40px,6vw,92px)}
 .consultora p{margin-top:36px;max-width:46ch;font-size:clamp(18px,1.6vw,24px);line-height:1.42;color:var(--fg-2)}
 @media (max-width:760px){.consultora{padding:88px 0 104px}.consultora p{margin-top:24px}}
 
+/* lista de capacidades */
+.capaz{padding:140px 0 0}
+.capaz ol{list-style:none;margin:44px 0 0;padding:0;border-top:1px solid var(--line-2)}
+.capaz li{border-bottom:1px solid var(--line-2)}
+.capaz a{display:grid;grid-template-columns:64px minmax(0,1.25fr) minmax(0,1fr) auto;align-items:center;gap:24px;padding:26px 0;transition:opacity .25s,padding .25s}
+.capaz h3{font-size:clamp(25px,2.9vw,46px);line-height:1.05}
+.capaz p{font-size:17px;line-height:1.45;color:var(--fg-2)}
+.capaz .mono{color:#96969C}
+@media (hover:hover){.capaz ol:hover a{opacity:.38}.capaz ol a:hover{opacity:1;padding-left:14px}}
+@media (max-width:760px){.capaz{padding-top:96px}.capaz ol{margin-top:28px}.capaz a{grid-template-columns:minmax(0,1fr) auto;gap:8px 16px;padding:22px 0}.capaz .mono.n{display:none}.capaz p{grid-column:1;font-size:16px}.capaz .f{grid-column:2;grid-row:1}}
+
 /* defensa */
 .defensa{padding:140px 0 0}
 .defensa .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center}
@@ -235,6 +246,21 @@ h2{font-size:clamp(40px,6vw,92px)}
   </section>
 </div>
 
+<section class="capaz" id="que-hacemos" aria-label="What Uniom Labs can do">
+  <div class="wrap">
+    <span class="mono">What we do</span>
+    <ol>
+      <li><a href="#contacto"><span class="mono n" aria-hidden="true">01</span><h3>Artificial intelligence</h3><p>Software that reads orders and documents, and understands what happens in a video.</p><span class="f" aria-hidden="true">→</span></a></li>
+      <li><a href="/en/saas-and-automation/"><span class="mono n" aria-hidden="true">02</span><h3>Software for companies</h3><p>Tools built around the way you work, with nothing you do not need.</p><span class="f" aria-hidden="true">→</span></a></li>
+      <li><a href="/en/saas-and-automation/"><span class="mono n" aria-hidden="true">03</span><h3>Automation</h3><p>Repetitive tasks get done on their own and your team gains time.</p><span class="f" aria-hidden="true">→</span></a></li>
+      <li><a href="/en/cybersecurity/"><span class="mono n" aria-hidden="true">04</span><h3>Security systems</h3><p>We look for the weak points in your company and help you close them.</p><span class="f" aria-hidden="true">→</span></a></li>
+      <li><a href="#defensa"><span class="mono n" aria-hidden="true">05</span><h3>Software for defence</h3><p>Surveillance and 3D terrain maps for the armed forces. In development.</p><span class="f" aria-hidden="true">→</span></a></li>
+      <li><a href="#contacto"><span class="mono n" aria-hidden="true">06</span><h3>Strategic consulting</h3><p>We tell you where to start, what it costs and what is not worth doing.</p><span class="f" aria-hidden="true">→</span></a></li>
+      <li><a href="/en/3d-rendering/"><span class="mono n" aria-hidden="true">07</span><h3>3D rendering</h3><p>Buildings you can see and walk through before they are built.</p><span class="f" aria-hidden="true">→</span></a></li>
+    </ol>
+  </div>
+</section>
+
 <section class="defensa" id="defensa">
   <div class="wrap">
     <div><span class="mono">Sectors</span>
@@ -259,7 +285,7 @@ h2{font-size:clamp(40px,6vw,92px)}
     <h2>What do you need?</h2>
     <form class="consulta" id="consulta" action="https://formsubmit.co/uniomlabs@gmail.com" method="post" data-enviando="Sending…">
       <input type="hidden" name="_subject" value="Enquiry from uniomlabs.com"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
-      <fieldset class="todo"><legend>What would you like to talk about?</legend><div class="temas"><label><input type="radio" name="Topic" value="Custom software"><span>Custom software</span></label><label><input type="radio" name="Topic" value="Automation"><span>Automation</span></label><label><input type="radio" name="Topic" value="3D rendering"><span>3D rendering</span></label><label><input type="radio" name="Topic" value="Cybersecurity"><span>Cybersecurity</span></label><label><input type="radio" name="Topic" value="Defence"><span>Defence</span></label><label><input type="radio" name="Topic" value="Something else"><span>Something else</span></label></div></fieldset>
+      <fieldset class="todo"><legend>What would you like to talk about?</legend><div class="temas"><label><input type="radio" name="Topic" value="Custom software"><span>Custom software</span></label><label><input type="radio" name="Topic" value="Automation"><span>Automation</span></label><label><input type="radio" name="Topic" value="3D rendering"><span>3D rendering</span></label><label><input type="radio" name="Topic" value="Cybersecurity"><span>Cybersecurity</span></label><label><input type="radio" name="Topic" value="Defence"><span>Defence</span></label><label><input type="radio" name="Topic" value="Consulting"><span>Consulting</span></label><label><input type="radio" name="Topic" value="Something else"><span>Something else</span></label></div></fieldset>
       <label class="campo todo"><span>Tell us what you need</span><textarea name="message" rows="5" maxlength="4000" required></textarea></label>
       <label class="campo"><span>Name</span><input name="name" autocomplete="name" maxlength="120" required></label>
       <label class="campo"><span>Company (optional)</span><input name="company" autocomplete="organization" maxlength="160"></label>

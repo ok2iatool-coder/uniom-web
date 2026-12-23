@@ -101,6 +101,17 @@ h2{font-size:clamp(40px,6vw,92px)}
 .consultora p{margin-top:36px;max-width:46ch;font-size:clamp(18px,1.6vw,24px);line-height:1.42;color:var(--fg-2)}
 @media (max-width:760px){.consultora{padding:88px 0 104px}.consultora p{margin-top:24px}}
 
+/* lista de capacidades */
+.capaz{padding:140px 0 0}
+.capaz ol{list-style:none;margin:44px 0 0;padding:0;border-top:1px solid var(--line-2)}
+.capaz li{border-bottom:1px solid var(--line-2)}
+.capaz a{display:grid;grid-template-columns:64px minmax(0,1.25fr) minmax(0,1fr) auto;align-items:center;gap:24px;padding:26px 0;transition:opacity .25s,padding .25s}
+.capaz h3{font-size:clamp(25px,2.9vw,46px);line-height:1.05}
+.capaz p{font-size:17px;line-height:1.45;color:var(--fg-2)}
+.capaz .mono{color:#96969C}
+@media (hover:hover){.capaz ol:hover a{opacity:.38}.capaz ol a:hover{opacity:1;padding-left:14px}}
+@media (max-width:760px){.capaz{padding-top:96px}.capaz ol{margin-top:28px}.capaz a{grid-template-columns:minmax(0,1fr) auto;gap:8px 16px;padding:22px 0}.capaz .mono.n{display:none}.capaz p{grid-column:1;font-size:16px}.capaz .f{grid-column:2;grid-row:1}}
+
 /* defensa */
 .defensa{padding:140px 0 0}
 .defensa .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center}
@@ -235,6 +246,21 @@ h2{font-size:clamp(40px,6vw,92px)}
   </section>
 </div>
 
+<section class="capaz" id="que-hacemos" aria-label="Capacidades de Uniom Labs">
+  <div class="wrap">
+    <span class="mono">Lo que hacemos</span>
+    <ol>
+      <li><a href="#contacto"><span class="mono n" aria-hidden="true">01</span><h3>Inteligencia artificial</h3><p>Programas que leen pedidos y documentos, y entienden lo que pasa en un vídeo.</p><span class="f" aria-hidden="true">→</span></a></li>
+      <li><a href="/saas-y-automatizaciones/"><span class="mono n" aria-hidden="true">02</span><h3>Software para empresas</h3><p>Herramientas hechas a tu forma de trabajar, sin funciones de sobra.</p><span class="f" aria-hidden="true">→</span></a></li>
+      <li><a href="/saas-y-automatizaciones/"><span class="mono n" aria-hidden="true">03</span><h3>Automatización</h3><p>Las tareas repetidas se hacen solas y tu equipo gana tiempo.</p><span class="f" aria-hidden="true">→</span></a></li>
+      <li><a href="/ciberseguridad/"><span class="mono n" aria-hidden="true">04</span><h3>Sistemas de seguridad</h3><p>Buscamos los puntos débiles de tu empresa y te ayudamos a cerrarlos.</p><span class="f" aria-hidden="true">→</span></a></li>
+      <li><a href="#defensa"><span class="mono n" aria-hidden="true">05</span><h3>Software para defensa</h3><p>Vigilancia y mapas 3D del terreno para las fuerzas armadas. En desarrollo.</p><span class="f" aria-hidden="true">→</span></a></li>
+      <li><a href="#contacto"><span class="mono n" aria-hidden="true">06</span><h3>Consultoría estratégica</h3><p>Te decimos por dónde empezar, cuánto cuesta y qué no merece la pena.</p><span class="f" aria-hidden="true">→</span></a></li>
+      <li><a href="/renderizacion-3d/"><span class="mono n" aria-hidden="true">07</span><h3>Renderización 3D</h3><p>Edificios que se pueden ver y recorrer antes de construirse.</p><span class="f" aria-hidden="true">→</span></a></li>
+    </ol>
+  </div>
+</section>
+
 <section class="defensa" id="defensa">
   <div class="wrap">
     <div><span class="mono">Sectores</span>
@@ -259,7 +285,7 @@ h2{font-size:clamp(40px,6vw,92px)}
     <h2>¿Qué necesitas?</h2>
     <form class="consulta" id="consulta" action="https://formsubmit.co/uniomlabs@gmail.com" method="post" data-enviando="Enviando…">
       <input type="hidden" name="_subject" value="Consulta desde uniomlabs.com"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
-      <fieldset class="todo"><legend>¿Sobre qué quieres hablar?</legend><div class="temas"><label><input type="radio" name="Tema" value="Programa a medida"><span>Programa a medida</span></label><label><input type="radio" name="Tema" value="Automatización"><span>Automatización</span></label><label><input type="radio" name="Tema" value="Render 3D"><span>Render 3D</span></label><label><input type="radio" name="Tema" value="Ciberseguridad"><span>Ciberseguridad</span></label><label><input type="radio" name="Tema" value="Defensa"><span>Defensa</span></label><label><input type="radio" name="Tema" value="Otra cosa"><span>Otra cosa</span></label></div></fieldset>
+      <fieldset class="todo"><legend>¿Sobre qué quieres hablar?</legend><div class="temas"><label><input type="radio" name="Tema" value="Programa a medida"><span>Programa a medida</span></label><label><input type="radio" name="Tema" value="Automatización"><span>Automatización</span></label><label><input type="radio" name="Tema" value="Render 3D"><span>Render 3D</span></label><label><input type="radio" name="Tema" value="Ciberseguridad"><span>Ciberseguridad</span></label><label><input type="radio" name="Tema" value="Defensa"><span>Defensa</span></label><label><input type="radio" name="Tema" value="Consultoría"><span>Consultoría</span></label><label><input type="radio" name="Tema" value="Otra cosa"><span>Otra cosa</span></label></div></fieldset>
       <label class="campo todo"><span>Cuéntanos qué necesitas</span><textarea name="message" rows="5" maxlength="4000" required></textarea></label>
       <label class="campo"><span>Nombre</span><input name="name" autocomplete="name" maxlength="120" required></label>
       <label class="campo"><span>Empresa (opcional)</span><input name="company" autocomplete="organization" maxlength="160"></label>
