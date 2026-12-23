@@ -2,6 +2,10 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<!-- seguridad: solo se ejecutan los .js de /js; un script escrito dentro del HTML no funcionara -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src https://formsubmit.co https://api.web3forms.com; form-action https://formsubmit.co https://api.web3forms.com; base-uri 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script src="/js/seguro.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Matteo Russo Domingo | Uniom Labs</title>
 <meta name="description" content="Matteo Russo Domingo es la persona detrás de Uniom Labs, estudio de renderización 3D, ciberseguridad, SaaS y automatización con inteligencia artificial.">
