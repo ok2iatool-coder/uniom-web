@@ -28,7 +28,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/fuentes/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/video/portada.jpg" as="image" fetchpriority="high">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://uniomlabs.com/#organizacion","name":"Uniom Labs","alternateName":"Uniom","sameAs":["https://www.instagram.com/uniomlabs/","https://x.com/uniomlabs"],"url":"https://uniomlabs.com/","logo":{"@type":"ImageObject","url":"https://uniomlabs.com/img/logo-512.png","width":512,"height":512},"image":"https://uniomlabs.com/img/compartir.jpg","description":"Consultora de inteligencia artificial: programas a medida, automatización, renderización 3D y ciberseguridad.","email":"uniomlabs@gmail.com","founder":{"@id":"https://uniomlabs.com/sobre-mi/#persona"},"knowsAbout":["Renderización 3D de arquitectura","Ciberseguridad para empresas","Desarrollo de SaaS y automatización con inteligencia artificial"],"contactPoint":{"@type":"ContactPoint","contactType":"sales","email":"uniomlabs@gmail.com","availableLanguage":["es","en"]}},{"@type":"Person","@id":"https://uniomlabs.com/sobre-mi/#persona","name":"Matteo Russo Domingo","url":"https://uniomlabs.com/sobre-mi/","worksFor":{"@id":"https://uniomlabs.com/#organizacion"}},{"@type":"WebSite","@id":"https://uniomlabs.com/#web","url":"https://uniomlabs.com/","name":"Uniom Labs","inLanguage":"es","publisher":{"@id":"https://uniomlabs.com/#organizacion"}},{"@type":"WebPage","@id":"https://uniomlabs.com/#pagina","url":"https://uniomlabs.com/","name":"Uniom Labs | Consultora de IA, render 3D y ciberseguridad","description":"Consultora de inteligencia artificial. Creamos programas a medida, automatizaciones, renders 3D y ciberseguridad para empresas de cualquier sector.","inLanguage":"es","isPartOf":{"@id":"https://uniomlabs.com/#web"},"about":{"@id":"https://uniomlabs.com/#organizacion"},"primaryImageOfPage":"https://uniomlabs.com/img/compartir.jpg"},{"@type":"ItemList","name":"Servicios","itemListElement":[{"@type":"ListItem","position":1,"name":"Renderización 3D","url":"https://uniomlabs.com/renderizacion-3d/"},{"@type":"ListItem","position":2,"name":"Ciberseguridad","url":"https://uniomlabs.com/ciberseguridad/"},{"@type":"ListItem","position":3,"name":"SaaS y automatizaciones","url":"https://uniomlabs.com/saas-y-automatizaciones/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://uniomlabs.com/#organizacion","name":"Uniom Labs","alternateName":"Uniom","foundingDate":"2026","sameAs":["https://www.instagram.com/uniomlabs/","https://x.com/uniomlabs"],"url":"https://uniomlabs.com/","logo":{"@type":"ImageObject","url":"https://uniomlabs.com/img/logo-512.png","width":512,"height":512},"image":"https://uniomlabs.com/img/compartir.jpg","description":"Consultora de inteligencia artificial: programas a medida, automatización, renderización 3D y ciberseguridad.","email":"uniomlabs@gmail.com","founder":{"@id":"https://uniomlabs.com/sobre-mi/#persona"},"knowsAbout":["Renderización 3D de arquitectura","Ciberseguridad para empresas","Desarrollo de SaaS y automatización con inteligencia artificial"],"contactPoint":{"@type":"ContactPoint","contactType":"sales","email":"uniomlabs@gmail.com","availableLanguage":["es","en"]}},{"@type":"Person","@id":"https://uniomlabs.com/sobre-mi/#persona","name":"Matteo Russo Domingo","url":"https://uniomlabs.com/sobre-mi/","worksFor":{"@id":"https://uniomlabs.com/#organizacion"}},{"@type":"WebSite","@id":"https://uniomlabs.com/#web","url":"https://uniomlabs.com/","name":"Uniom Labs","inLanguage":"es","publisher":{"@id":"https://uniomlabs.com/#organizacion"}},{"@type":"WebPage","@id":"https://uniomlabs.com/#pagina","url":"https://uniomlabs.com/","name":"Uniom Labs | Consultora de IA, render 3D y ciberseguridad","description":"Consultora de inteligencia artificial. Creamos programas a medida, automatizaciones, renders 3D y ciberseguridad para empresas de cualquier sector.","inLanguage":"es","isPartOf":{"@id":"https://uniomlabs.com/#web"},"about":{"@id":"https://uniomlabs.com/#organizacion"},"primaryImageOfPage":"https://uniomlabs.com/img/compartir.jpg"},{"@type":"ItemList","name":"Servicios","itemListElement":[{"@type":"ListItem","position":1,"name":"Renderización 3D","url":"https://uniomlabs.com/renderizacion-3d/"},{"@type":"ListItem","position":2,"name":"Ciberseguridad","url":"https://uniomlabs.com/ciberseguridad/"},{"@type":"ListItem","position":3,"name":"SaaS y automatizaciones","url":"https://uniomlabs.com/saas-y-automatizaciones/"}]}]}</script>
 <style>
 @font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(fuentes/Inter-latin.woff2) format('woff2')}
 @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:100 800;font-display:swap;src:url(fuentes/JetBrainsMono-latin.woff2) format('woff2')}
@@ -100,6 +100,16 @@ h2{font-size:clamp(40px,6vw,92px)}
 .consultora h2{font-size:clamp(42px,7.4vw,124px);max-width:12ch;margin:22px 0 0 -.05em;text-wrap:balance}
 .consultora p{margin-top:36px;max-width:46ch;font-size:clamp(18px,1.6vw,24px);line-height:1.42;color:var(--fg-2)}
 @media (max-width:760px){.consultora{padding:88px 0 104px}.consultora p{margin-top:24px}}
+
+/* defensa */
+.defensa{padding:140px 0 0}
+.defensa .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center}
+.defensa h2{font-size:clamp(40px,5.6vw,92px);line-height:1;margin:22px 0 0 -.04em}
+.defensa p{margin-top:28px;max-width:40ch;font-size:clamp(18px,1.6vw,24px);line-height:1.42;color:var(--fg-2)}
+.defensa .estado{font-size:15px;color:#96969C;margin-top:22px}
+.defensa img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.consultora p.fundada{margin-top:44px;font-size:12.5px;color:#96969C}
+@media (max-width:760px){.defensa{padding-top:96px}.defensa .wrap{grid-template-columns:minmax(0,1fr);gap:40px}.defensa p{margin-top:20px}.consultora p.fundada{margin-top:32px}}
 
 /* empresas */
 .empresas{padding:140px 0 0}
@@ -203,6 +213,7 @@ h2{font-size:clamp(40px,6vw,92px)}
     <span class="mono">Qué somos</span>
     <h2>Consultora de inteligencia artificial.</h2>
     <p>Cuéntanos el problema, sea grande o pequeño, y construimos el programa que lo resuelve. Pruebas una primera versión antes de comprarlo.</p>
+    <p class="mono fundada">Fundada en 2026</p>
   </div>
 </section>
 
@@ -224,6 +235,16 @@ h2{font-size:clamp(40px,6vw,92px)}
   </section>
 </div>
 
+<section class="defensa" id="defensa">
+  <div class="wrap">
+    <div><span class="mono">Sectores</span>
+    <h2>Defensa y seguridad.</h2>
+    <p>Desarrollamos sistemas de vigilancia que convierten las imágenes de las cámaras en un mapa 3D, para ver qué pasa, dónde y cuándo.</p>
+    <p class="estado">En desarrollo. La imagen es de una simulación.</p></div>
+    <img src="/img/defensa.webp" width="1080" height="1350" loading="lazy" alt="Simulación 3D de un puerto: un barco de carga y dos remolcadores reconocidos por una cámara, con su ruta marcada en naranja">
+  </div>
+</section>
+
 <section class="empresas" id="empresas">
   <div class="wrap">
     <span class="mono">Empresas</span>
@@ -238,7 +259,7 @@ h2{font-size:clamp(40px,6vw,92px)}
     <h2>¿Qué necesitas?</h2>
     <form class="consulta" id="consulta" action="https://formsubmit.co/uniomlabs@gmail.com" method="post" data-enviando="Enviando…">
       <input type="hidden" name="_subject" value="Consulta desde uniomlabs.com"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
-      <fieldset class="todo"><legend>¿Sobre qué quieres hablar?</legend><div class="temas"><label><input type="radio" name="Tema" value="Programa a medida"><span>Programa a medida</span></label><label><input type="radio" name="Tema" value="Automatización"><span>Automatización</span></label><label><input type="radio" name="Tema" value="Render 3D"><span>Render 3D</span></label><label><input type="radio" name="Tema" value="Ciberseguridad"><span>Ciberseguridad</span></label><label><input type="radio" name="Tema" value="Otra cosa"><span>Otra cosa</span></label></div></fieldset>
+      <fieldset class="todo"><legend>¿Sobre qué quieres hablar?</legend><div class="temas"><label><input type="radio" name="Tema" value="Programa a medida"><span>Programa a medida</span></label><label><input type="radio" name="Tema" value="Automatización"><span>Automatización</span></label><label><input type="radio" name="Tema" value="Render 3D"><span>Render 3D</span></label><label><input type="radio" name="Tema" value="Ciberseguridad"><span>Ciberseguridad</span></label><label><input type="radio" name="Tema" value="Defensa"><span>Defensa</span></label><label><input type="radio" name="Tema" value="Otra cosa"><span>Otra cosa</span></label></div></fieldset>
       <label class="campo todo"><span>Cuéntanos qué necesitas</span><textarea name="message" rows="5" maxlength="4000" required></textarea></label>
       <label class="campo"><span>Nombre</span><input name="name" autocomplete="name" maxlength="120" required></label>
       <label class="campo"><span>Empresa (opcional)</span><input name="company" autocomplete="organization" maxlength="160"></label>
