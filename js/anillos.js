@@ -54,10 +54,10 @@
   function carga(){
     while(vivos<6){
       var i=sig();if(i<0)return;
-      (function(p,n){
+      (function(p,n,i){
         vivos++;
-        fetch('/escenas/'+p.esc+'/'+('00'+n).slice(-3)+'.webp?v=5').then(function(r){return r.ok?r.blob():null}).then(function(b){if(b){p.img[n]=b;pide()}}).catch(function(){}).then(function(){vivos--;carga()});
-      })(T[i],colas[i].shift());
+        fetch('/escenas/'+p.esc+'/'+('00'+n).slice(-3)+'.webp?v=5').then(function(r){return r.ok?r.blob():null}).then(function(b){if(!b)throw 0;p.img[n]=b;pide()}).catch(function(){/* si el servidor falla, se vuelve a pedir mas tarde */var f=p.falla=p.falla||{};f[n]=(f[n]||0)+1;if(f[n]<4)setTimeout(function(){colas[i].push(n);carga()},1500*f[n])}).then(function(){vivos--;carga()});
+      })(T[i],colas[i].shift(),i);
     }
   }
 /* solo se tienen descomprimidos los fotogramas cercanos, y se preparan fuera del hilo principal */
