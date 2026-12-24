@@ -112,6 +112,14 @@ h2{font-size:clamp(40px,6vw,92px)}
 .js .serv:nth-child(3) img,.js .serv:nth-child(3) .serv-t{transition-delay:.3s}
 
 /* proyectos y como trabajamos */
+.labs{padding:0 0 170px}.labs .mono{color:#96969C}
+.labs h2{font-size:clamp(38px,6.2vw,104px);line-height:1.04;margin:22px 0 0 -.04em}
+.labs h2 span{display:block;max-width:17ch;text-wrap:balance}
+.labs h2 span+span{margin-top:.28em}
+.labs p{margin-top:44px;max-width:46ch;font-size:clamp(18px,1.6vw,24px);line-height:1.42;color:var(--fg-2)}
+@media (max-width:760px){.labs{padding-bottom:104px}.labs p{margin-top:28px}}
+@media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){.labs h2 span{animation:encender linear both;animation-timeline:view();animation-range:entry 60% cover 42%}}}
+@keyframes encender{from{opacity:.18}to{opacity:1}}
 .proy{padding:20px 0 0}
 .proy h2,.pasos h2{font-size:clamp(36px,5vw,84px);line-height:1.02;margin:22px 0 0 -.04em;max-width:16ch;text-wrap:balance}
 .proy-r{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:72px 32px;margin-top:64px}
@@ -271,6 +279,14 @@ h2{font-size:clamp(40px,6vw,92px)}
   </div>
 </section>
 
+<section class="labs" id="labs">
+  <div class="wrap">
+    <span class="mono">Por qué Labs</span>
+    <h2><span>Le ponemos retos a la IA.</span> <span>Software nunca antes hecho.</span> <span>Y que funciona de verdad.</span></h2>
+    <p>Uniom Labs es un laboratorio. Buscamos lo que todavía no existe y lo construimos con inteligencia artificial. Si funciona, llega a tu empresa. Si no, se queda en el laboratorio.</p>
+  </div>
+</section>
+
 <section class="proy" id="proyectos">
   <div class="wrap">
     <span class="mono">Proyectos</span>
@@ -280,7 +296,7 @@ h2{font-size:clamp(40px,6vw,92px)}
       <article><a href="/renderizacion-3d/"><span class="foto"><img src="/img/proyectos/motor.webp" width="1200" height="900" loading="lazy" alt="Motor de cohete transparente con el combustible y la combustión a la vista"></span><h3>Un motor de cohete por dentro</h3><p>Una máquina así es difícil de explicar con planos. La animación enseña por dónde va el combustible y cómo arde.</p></a></article>
       <article><a href="/renderizacion-3d/"><span class="foto"><img src="/img/servicios/render-3d.webp" width="2560" height="1440" loading="lazy" alt="Render 3D de un edificio residencial al atardecer"></span><h3>Un edificio antes de la obra</h3><p>Quien compra sobre plano no sabe cómo quedará. Este modelo enseña la fachada, las plantas y las viviendas.</p></a></article>
     </div>
-    <p class="nota">Son demostraciones propias, no encargos de clientes.</p>
+    <p class="nota">Salidos de nuestro laboratorio: son demostraciones propias, no encargos de clientes.</p>
   </div>
 </section>
 

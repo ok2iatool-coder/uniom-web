@@ -112,6 +112,14 @@ h2{font-size:clamp(40px,6vw,92px)}
 .js .serv:nth-child(3) img,.js .serv:nth-child(3) .serv-t{transition-delay:.3s}
 
 /* proyectos y como trabajamos */
+.labs{padding:0 0 170px}.labs .mono{color:#96969C}
+.labs h2{font-size:clamp(38px,6.2vw,104px);line-height:1.04;margin:22px 0 0 -.04em}
+.labs h2 span{display:block;max-width:17ch;text-wrap:balance}
+.labs h2 span+span{margin-top:.28em}
+.labs p{margin-top:44px;max-width:46ch;font-size:clamp(18px,1.6vw,24px);line-height:1.42;color:var(--fg-2)}
+@media (max-width:760px){.labs{padding-bottom:104px}.labs p{margin-top:28px}}
+@media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){.labs h2 span{animation:encender linear both;animation-timeline:view();animation-range:entry 60% cover 42%}}}
+@keyframes encender{from{opacity:.18}to{opacity:1}}
 .proy{padding:20px 0 0}
 .proy h2,.pasos h2{font-size:clamp(36px,5vw,84px);line-height:1.02;margin:22px 0 0 -.04em;max-width:16ch;text-wrap:balance}
 .proy-r{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:72px 32px;margin-top:64px}
@@ -271,6 +279,14 @@ h2{font-size:clamp(40px,6vw,92px)}
   </div>
 </section>
 
+<section class="labs" id="labs">
+  <div class="wrap">
+    <span class="mono">Why Labs</span>
+    <h2><span>We set challenges for AI.</span> <span>Software never made before.</span> <span>And it really works.</span></h2>
+    <p>Uniom Labs is a laboratory. We look for what does not exist yet and build it with artificial intelligence. If it works, it reaches your company. If it doesn’t, it stays in the lab.</p>
+  </div>
+</section>
+
 <section class="proy" id="proyectos">
   <div class="wrap">
     <span class="mono">Projects</span>
@@ -280,7 +296,7 @@ h2{font-size:clamp(40px,6vw,92px)}
       <article><a href="/en/3d-rendering/"><span class="foto"><img src="/img/proyectos/motor.webp" width="1200" height="900" loading="lazy" alt="Transparent rocket engine showing the fuel and the combustion"></span><h3>A rocket engine from the inside</h3><p>A machine like this is hard to explain with drawings. The animation shows where the fuel goes and how it burns.</p></a></article>
       <article><a href="/en/3d-rendering/"><span class="foto"><img src="/img/servicios/render-3d.webp" width="2560" height="1440" loading="lazy" alt="3D render of a residential building at dusk"></span><h3>A building before it is built</h3><p>Buying off plan means not knowing how it will look. This model shows the façade, the floors and the homes.</p></a></article>
     </div>
-    <p class="nota">These are our own demonstrations, not client work.</p>
+    <p class="nota">Straight from our lab: these are our own demonstrations, not client work.</p>
   </div>
 </section>
 
