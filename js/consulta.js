@@ -14,7 +14,7 @@
         ok.querySelector('b').textContent=d.email;f.hidden=true;ok.hidden=false;ok.focus();
       })
       .catch(function(){
-        est.querySelector('a').href='mailto:uniomlabs@gmail.com?subject='+encodeURIComponent(d.subject)+'&body='+encodeURIComponent(f.elements.message.value+'\n\n'+f.elements.name.value);
+        est.querySelector('a').href='mailto:contacto@uniomlabs.com?subject='+encodeURIComponent(d.subject)+'&body='+encodeURIComponent(f.elements.message.value+'\n\n'+f.elements.name.value);
         est.hidden=false;
       })
       .then(function(){clearTimeout(t);b.disabled=false;b.firstChild.nodeValue=txt});
