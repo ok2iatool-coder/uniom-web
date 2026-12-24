@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <!-- seguridad: solo se ejecutan los .js de /js; un script escrito dentro del HTML no funcionara -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://formsubmit.co https://api.web3forms.com; form-action https://formsubmit.co https://api.web3forms.com; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.web3forms.com; form-action https://api.web3forms.com; base-uri 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script src="/js/seguro.js?v=2"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -340,16 +340,16 @@ h2{font-size:clamp(40px,6vw,92px)}
   <div class="wrap">
     <span class="mono">Contacto</span>
     <h2>¿Qué necesitas?</h2>
-    <form class="consulta" id="consulta" action="https://formsubmit.co/uniomlabs@gmail.com" method="post" data-enviando="Enviando…">
-      <input type="hidden" name="_subject" value="Consulta desde uniomlabs.com"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
+    <form class="consulta" id="consulta" action="https://api.web3forms.com/submit" method="post" data-enviando="Enviando…">
+      <input type="hidden" name="access_key" value="88187d26-bfe2-49a0-8b6d-91db1c2c7a79"><input type="hidden" name="subject" value="Consulta desde uniomlabs.com">
       <fieldset class="todo"><legend>¿Sobre qué quieres hablar?</legend><div class="temas"><label><input type="radio" name="Tema" value="Programa a medida"><span>Programa a medida</span></label><label><input type="radio" name="Tema" value="Automatización"><span>Automatización</span></label><label><input type="radio" name="Tema" value="Render 3D"><span>Render 3D</span></label><label><input type="radio" name="Tema" value="Ciberseguridad"><span>Ciberseguridad</span></label><label><input type="radio" name="Tema" value="Defensa"><span>Defensa</span></label><label><input type="radio" name="Tema" value="Consultoría"><span>Consultoría</span></label><label><input type="radio" name="Tema" value="Otra cosa"><span>Otra cosa</span></label></div></fieldset>
       <label class="campo todo"><span>Cuéntanos qué necesitas</span><textarea name="message" rows="5" maxlength="4000" required></textarea></label>
       <label class="campo"><span>Nombre</span><input name="name" autocomplete="name" maxlength="120" required></label>
       <label class="campo"><span>Empresa (opcional)</span><input name="company" autocomplete="organization" maxlength="160"></label>
       <label class="campo todo"><span>Correo</span><input type="email" name="email" autocomplete="email" maxlength="200" required></label>
-      <div class="trampa" aria-hidden="true"><label>Deja este campo vacío<input name="_honey" tabindex="-1" autocomplete="off"></label></div>
+      <div class="trampa" aria-hidden="true"><label>Deja este campo vacío<input name="botcheck" tabindex="-1" autocomplete="off"></label></div>
       <div class="todo"><label class="acepto"><input type="checkbox" required><span>Acepto que Uniom Labs use estos datos para responder a mi consulta.</span></label>
-      <details class="datos"><summary>Qué hacemos con tus datos</summary><p>El responsable es Matteo Russo Domingo (Uniom Labs). Usamos lo que escribes solo para responderte. El envío lo gestiona FormSubmit, que guarda una copia durante 30 días y nos la manda por correo. Puedes pedir ver, corregir o borrar tus datos escribiendo a uniomlabs@gmail.com, y reclamar ante la Agencia Española de Protección de Datos.</p></details></div>
+      <details class="datos"><summary>Qué hacemos con tus datos</summary><p>El responsable es Matteo Russo Domingo (Uniom Labs). Usamos lo que escribes solo para responderte. El envío lo gestiona Web3Forms, un servicio alojado en Estados Unidos, que nos lo manda por correo y puede guardar una copia hasta 3 años. Puedes pedir ver, corregir o borrar tus datos escribiendo a uniomlabs@gmail.com, y reclamar ante la Agencia Española de Protección de Datos.</p></details></div>
       <div class="todo"><button class="enviar" type="submit">Enviar consulta <span aria-hidden="true">→</span></button>
       <p class="consulta-error" id="consulta-estado" role="alert" hidden>No se ha podido enviar. Tu texto sigue aquí: prueba otra vez o <a href="mailto:uniomlabs@gmail.com">mándalo por correo</a>.</p></div>
     </form>
@@ -368,6 +368,6 @@ h2{font-size:clamp(40px,6vw,92px)}
 
 <script src="/js/anillos.js?v=8"></script>
 <script src="/js/portada.js"></script>
-<script src="/js/consulta.js" defer></script>
+<script src="/js/consulta.js?v=2" defer></script>
 </body>
 </html>

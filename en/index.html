@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <!-- seguridad: solo se ejecutan los .js de /js; un script escrito dentro del HTML no funcionara -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://formsubmit.co https://api.web3forms.com; form-action https://formsubmit.co https://api.web3forms.com; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://api.web3forms.com; form-action https://api.web3forms.com; base-uri 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script src="/js/seguro.js?v=2"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -340,16 +340,16 @@ h2{font-size:clamp(40px,6vw,92px)}
   <div class="wrap">
     <span class="mono">Contact</span>
     <h2>What do you need?</h2>
-    <form class="consulta" id="consulta" action="https://formsubmit.co/uniomlabs@gmail.com" method="post" data-enviando="Sending…">
-      <input type="hidden" name="_subject" value="Enquiry from uniomlabs.com"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
+    <form class="consulta" id="consulta" action="https://api.web3forms.com/submit" method="post" data-enviando="Sending…">
+      <input type="hidden" name="access_key" value="88187d26-bfe2-49a0-8b6d-91db1c2c7a79"><input type="hidden" name="subject" value="Enquiry from uniomlabs.com">
       <fieldset class="todo"><legend>What would you like to talk about?</legend><div class="temas"><label><input type="radio" name="Topic" value="Custom software"><span>Custom software</span></label><label><input type="radio" name="Topic" value="Automation"><span>Automation</span></label><label><input type="radio" name="Topic" value="3D rendering"><span>3D rendering</span></label><label><input type="radio" name="Topic" value="Cybersecurity"><span>Cybersecurity</span></label><label><input type="radio" name="Topic" value="Defence"><span>Defence</span></label><label><input type="radio" name="Topic" value="Consulting"><span>Consulting</span></label><label><input type="radio" name="Topic" value="Something else"><span>Something else</span></label></div></fieldset>
       <label class="campo todo"><span>Tell us what you need</span><textarea name="message" rows="5" maxlength="4000" required></textarea></label>
       <label class="campo"><span>Name</span><input name="name" autocomplete="name" maxlength="120" required></label>
       <label class="campo"><span>Company (optional)</span><input name="company" autocomplete="organization" maxlength="160"></label>
       <label class="campo todo"><span>Email</span><input type="email" name="email" autocomplete="email" maxlength="200" required></label>
-      <div class="trampa" aria-hidden="true"><label>Leave this field empty<input name="_honey" tabindex="-1" autocomplete="off"></label></div>
+      <div class="trampa" aria-hidden="true"><label>Leave this field empty<input name="botcheck" tabindex="-1" autocomplete="off"></label></div>
       <div class="todo"><label class="acepto"><input type="checkbox" required><span>I agree that Uniom Labs may use these details to answer my enquiry.</span></label>
-      <details class="datos"><summary>What we do with your data</summary><p>The controller is Matteo Russo Domingo (Uniom Labs). We use what you write only to answer you. Delivery is handled by FormSubmit, which keeps a copy for 30 days and emails it to us. You can ask to see, correct or delete your data by writing to uniomlabs@gmail.com, and complain to the Spanish Data Protection Agency.</p></details></div>
+      <details class="datos"><summary>What we do with your data</summary><p>The controller is Matteo Russo Domingo (Uniom Labs). We use what you write only to answer you. Delivery is handled by Web3Forms, a service hosted in the United States, which emails it to us and may keep a copy for up to 3 years. You can ask to see, correct or delete your data by writing to uniomlabs@gmail.com, and complain to the Spanish Data Protection Agency.</p></details></div>
       <div class="todo"><button class="enviar" type="submit">Send enquiry <span aria-hidden="true">→</span></button>
       <p class="consulta-error" id="consulta-estado" role="alert" hidden>It could not be sent. Your text is still here: try again or <a href="mailto:uniomlabs@gmail.com">send it by email</a>.</p></div>
     </form>
@@ -368,6 +368,6 @@ h2{font-size:clamp(40px,6vw,92px)}
 
 <script src="/js/anillos.js?v=8"></script>
 <script src="/js/portada.js"></script>
-<script src="/js/consulta.js" defer></script>
+<script src="/js/consulta.js?v=2" defer></script>
 </body>
 </html>
