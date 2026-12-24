@@ -6,9 +6,9 @@
   var marca=sec.querySelector('.marca'),baja=sec.querySelector('.baja'),rot=[].slice.call(sec.querySelectorAll('.rotulo'));
   /* trozo del logo (caja de 40x40), centro visual y escena. fx: punto que no se corta en movil */
   var T=[
-    {d:'M1.996 28.709A20 20 0 0 1 18.540 .053L18.540 7.284A12.8 12.8 0 0 0 8.257 25.094Z',bx:9.27,by:14.4,med:210,esc:'defensa',n:191,fx:.5,quieto:1.9},
+    {d:'M1.996 28.709A20 20 0 0 1 18.540 .053L18.540 7.284A12.8 12.8 0 0 0 8.257 25.094Z',bx:9.27,by:14.4,med:210,esc:'edificio',n:160,fx:.45,fija:true,quieto:2.7},
     {d:'M36.544 31.238A20 20 0 0 1 3.456 31.238L9.717 27.623A12.8 12.8 0 0 0 30.283 27.623Z',bx:20,by:33.8,med:90,esc:'puerto',n:189,fx:.5,fija:true,quieto:2},
-    {d:'M21.460 .053A20 20 0 0 1 38.004 28.709L31.743 25.094A12.8 12.8 0 0 0 21.460 7.284Z',bx:30.73,by:14.4,med:330,esc:'motor',n:217,fx:.49,fija:true,quieto:2.7}
+    {d:'M21.460 .053A20 20 0 0 1 38.004 28.709L31.743 25.094A12.8 12.8 0 0 0 21.460 7.284Z',bx:30.73,by:14.4,med:330,esc:'defensa',n:191,fx:.5,quieto:1.9}
   ];
   /* medidas en pantallas de scroll: abrir, cerrar y pausa a oscuras con los tres trozos */
   var ABRE=1.25,CIERRA=1.1,PAUSA=.5,PASO=.72,t0=1.75;
@@ -93,8 +93,10 @@
   function foto(p,m,n,al){
     var z=Math.max(W/m.width,H/m.height)*(fino?1.03:1);
     if(ret&&p.esc==='puerto')z=W/.72/m.width;
+    /* en movil el edificio se ve entero y los bordes se funden con el fondo */var marco=ret&&p.esc==='edificio';if(marco)z=W/.5/m.width;
     /* puerto y motor: camara fija, sin zoom ni desplazamiento */var rx=p.fija?0:px,ry=p.fija?0:py;z*=p.fija?1:zum;var w=m.width*z,h=m.height*z,x=W/2-w*p.fx,y=(H-h)/2;if(w>=W)x=Math.min(0,Math.max(W-w,x-rx*W*.012));if(h>=H)y=Math.min(0,Math.max(H-h,y-ry*H*.012));
-    c.globalAlpha=al;c.drawImage(m,x,y,w,h);
+    if(marco)y=H*.42-h*.5;c.globalAlpha=al;c.drawImage(m,x,y,w,h);
+    if(marco)[[y-1,y+h*.24],[y+h+1,y+h*.72]].forEach(function(b){var g=c.createLinearGradient(0,b[0],0,b[1]);g.addColorStop(0,'#000');g.addColorStop(1,'rgba(0,0,0,0)');c.globalAlpha=al;c.fillStyle=g;c.fillRect(0,Math.min(b[0],b[1])-1,W,Math.abs(b[1]-b[0])+2)});
   }
 
   var TAU=Math.PI*2,rad=Math.PI/180;
