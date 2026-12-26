@@ -6,8 +6,8 @@
   var marca=sec.querySelector('.marca'),baja=sec.querySelector('.baja'),rot=[].slice.call(sec.querySelectorAll('.rotulo'));
   /* trozo del logo (caja de 40x40), centro visual y escena. fx: punto que no se corta en movil */
   var T=[
-    {d:'M1.996 28.709A20 20 0 0 1 18.540 .053L18.540 7.284A12.8 12.8 0 0 0 8.257 25.094Z',bx:9.27,by:14.4,med:210,esc:'edificio',n:160,fx:.45,fija:true,quieto:2.7},
-    {d:'M36.544 31.238A20 20 0 0 1 3.456 31.238L9.717 27.623A12.8 12.8 0 0 0 30.283 27.623Z',bx:20,by:33.8,med:90,esc:'puerto',n:189,fx:.5,fija:true,quieto:2},
+    {d:'M1.996 28.709A20 20 0 0 1 18.540 .053L18.540 7.284A12.8 12.8 0 0 0 8.257 25.094Z',bx:9.27,by:14.4,med:210,esc:'puerto',n:189,fx:.5,fija:true,quieto:2},
+    {d:'M36.544 31.238A20 20 0 0 1 3.456 31.238L9.717 27.623A12.8 12.8 0 0 0 30.283 27.623Z',bx:20,by:33.8,med:90,esc:'edificio',n:160,fx:.45,fija:true,quieto:2.7},
     {d:'M21.460 .053A20 20 0 0 1 38.004 28.709L31.743 25.094A12.8 12.8 0 0 0 21.460 7.284Z',bx:30.73,by:14.4,med:330,esc:'defensa',n:191,fx:.5,quieto:1.9}
   ];
   /* medidas en pantallas de scroll: abrir, cerrar y pausa a oscuras con los tres trozos */
