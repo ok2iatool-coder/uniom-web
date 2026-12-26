@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://uniomlabs.com/sitemap.xml
+Sitemap: https://vectancetech.com/sitemap.xml
