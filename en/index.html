@@ -83,6 +83,7 @@ h2{font-size:clamp(40px,6vw,92px)}
 .vivo .anillos .marca{position:absolute;left:0;right:0;padding:0}
 .vivo .anillos .rotulo{position:absolute;left:0;top:0;padding:0;white-space:nowrap;opacity:0;transform-origin:0 0;will-change:transform,opacity}
 .anillos .rotulo .l{display:inline-block;transform-origin:0 100%}
+.vivo .anillos .rotulo br{display:none}@media (max-aspect-ratio:9/10){.vivo .anillos .rotulo br{display:inline}}
 .vivo .anillos .rotulo{pointer-events:none;user-select:none}
 .vivo .anillos .baja{display:block;position:absolute;left:50%;bottom:34px;width:1px;height:46px;background:rgba(255,255,255,.18);overflow:hidden}
 .anillos .baja::after{content:"";position:absolute;left:0;top:0;width:1px;height:18px;background:#fff;animation:baja 1.9s cubic-bezier(.6,0,.3,1) infinite}
@@ -262,9 +263,9 @@ h2{font-size:clamp(40px,6vw,92px)}
   <div class="fijo">
     <canvas aria-hidden="true"></canvas>
     <div class="marca" aria-hidden="true"><b>Vectance</b></div>
-    <h2 class="rotulo">Vectance Software</h2><img src="/escenas/puerto/188.webp?v=5" width="1600" height="900" loading="lazy" alt="">
-    <h2 class="rotulo">Vectance Labs</h2><img src="/escenas/edificio/159.webp" width="1600" height="900" loading="lazy" alt="">
-    <h2 class="rotulo">Vectance Defence</h2><img src="/escenas/defensa/190.webp" width="1600" height="900" loading="lazy" alt="">
+    <h2 class="rotulo">Vectance <br>Software</h2><img src="/escenas/puerto/188.webp?v=5" width="1600" height="900" loading="lazy" alt="">
+    <h2 class="rotulo">Vectance <br>Renderization</h2><img src="/escenas/edificio/159.webp" width="1600" height="900" loading="lazy" alt="">
+    <h2 class="rotulo">Vectance <br>Defence</h2><img src="/escenas/defensa/190.webp" width="1600" height="900" loading="lazy" alt="">
     <span class="baja" aria-hidden="true"></span>
   </div>
 </section>
